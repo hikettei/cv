@@ -117,10 +117,10 @@
   dates: "Mar 2026 - Present",
   meta: [Full-time · Remote · San Francisco, CA, USA],
 )
-- Proposed #external-link("https://arxiv.org/abs/2607.06763", [DFlash-TfM]),
-  a state-of-the-art speculative decoding algorithm for efficient LLM inference.
-- Co-developed #external-link("https://trymirai.com/blog/speculative-decoding-in-uzu", [speculative decoding in Uzu]),
-  shipped as part of an official Uzu release.
+- Proposed #external-link("https://arxiv.org/abs/2607.06763", [TfM]),
+  a tree-based speculative decoding framework for efficient LLM inference.
+- Released #external-link("https://trymirai.com/blog/speculative-decoding-in-uzu", [speculative decoding in Uzu]).
+- Maintain the training pipeline.
 
 #v(3.5pt)
 #entry-heading(
@@ -129,17 +129,16 @@
   dates: "Dec 2023 - Aug 2026",
   meta: [Part-time · Hybrid · Minato-ku, Tokyo, Japan],
 )
-- Developed deep-learning compilers and quantization methods for computer vision.
-- Researched efficient training methods for mixture-of-experts models.
-- Built reinforcement learning infrastructure for automated RTL design
-  on a 56-H200 GPU cluster, including agents, training harnesses,
-  and data/evaluation pipelines.
+- Deep-learning compilers and quantization methods for computer vision.
+- Efficient training methods for mixture-of-experts models.
+- Responsible for RL infrastructure for automated RTL design, including agents, harnesses, and data/eval pipelines.
 
-#section("Publication")
+#section("Publications")
 #text(size: 9.6pt)[
-  *Yuma Oda*, Ryan Mathieu, Roman Knyazhitskiy, and Artur Chakhvadze.
+  *Y.~Oda*, R.~Mathieu, R.~Knyazhitskiy, N.~Voinilenko, C.-C.~Yeh, and A.~Chakhvadze.
   “Trees from Marginals: Autoregressive drafting with factorized priors.”
-  _Under review at ICLR 2027._
+  _Accepted to the ICLR 2027 main conference._
+  #external-link("https://openreview.net/forum?id=fMak91fLpR", [OpenReview]) ·
   #external-link("https://arxiv.org/abs/2607.06763", [arXiv]).
 ]
 
